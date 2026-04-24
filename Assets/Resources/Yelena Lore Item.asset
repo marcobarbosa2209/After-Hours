@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eca2808725f3449f59d94897eeb95c44, type: 3}
+  m_Name: Yelena Lore Item
+  m_EditorClassIdentifier: Assembly-CSharp::Item
+  displayName: Restricted Folder
+  description: "Background:\\n    Yelena is a 32-year-old private security consultant,
+    formerly a detective with the city\u2019s police department.     Known for her
+    analytical mind and unshakable composure, Yelena specialized in criminal profiling
+    and interrogation.     Her ability to read people and maintain control under
+    pressure made her a valuable asset; until hers obsession with an unsolved case
+    led to her dismissal.    \\n\\nReason for selection:\\n   Yelena\u2019s mental
+    fortitude and methodical approach makes her a perfect candidate to test the effects
+    of the gas on individuals with high stress tolerance.     The company wants to
+    see how long a woman trained to rationalize everything can hold her sanity when
+    logic begins to fail.  "
+  icon: {fileID: 21300000, guid: 7abb67ec7868946f7995f8551db964f8, type: 3}
+  prefab: {fileID: 1574390684586362848, guid: eb9c6495d2fa84d9f87e47338fd9aba4, type: 3}
+  handPrefab: {fileID: 1574390684586362848, guid: eb9c6495d2fa84d9f87e47338fd9aba4, type: 3}
+  isUniqueItem: 0
+  usageType: 0
+  initialBatteryTime: 300
+  batteryRestoreTime: 0
+  position: {x: 0, y: 0, z: 0.1}
+  rotation: {x: 327.19998, y: 200.00002, z: -0.0000045707043}
+  scale: {x: 0.1, y: 0.1, z: 0.1}

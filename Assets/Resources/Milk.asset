@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eca2808725f3449f59d94897eeb95c44, type: 3}
+  m_Name: Milk
+  m_EditorClassIdentifier: Assembly-CSharp::Item
+  displayName: Milk
+  description: Who doesn't love milk
+  icon: {fileID: 21300000, guid: fc4fa4883c12b4863b41036d5ed34974, type: 3}
+  prefab: {fileID: 7322623339775599671, guid: e9bc2ca11a4054d759281519d6a90206, type: 3}
+  handPrefab: {fileID: 7322623339775599671, guid: e9bc2ca11a4054d759281519d6a90206, type: 3}
+  isUniqueItem: 0
+  usageType: 5
+  initialBatteryTime: 300
+  batteryRestoreTime: 0
+  position: {x: 0.05, y: 0, z: 0.1}
+  rotation: {x: 270, y: 120.00001, z: 0}
+  scale: {x: 0.05, y: 0.05, z: 0.0781292}

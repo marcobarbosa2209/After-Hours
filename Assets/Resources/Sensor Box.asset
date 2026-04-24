@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eca2808725f3449f59d94897eeb95c44, type: 3}
+  m_Name: Sensor Box
+  m_EditorClassIdentifier: Assembly-CSharp::Item
+  displayName: Sensor Box
+  description: 3 2 9
+  icon: {fileID: 21300000, guid: 82e60003b2c8b472791d910ebb1cc518, type: 3}
+  prefab: {fileID: 3061367279003111327, guid: 50cd9936c3f5e4703b5a26507d10147b, type: 3}
+  handPrefab: {fileID: 3061367279003111327, guid: 50cd9936c3f5e4703b5a26507d10147b, type: 3}
+  isUniqueItem: 0
+  usageType: 0
+  initialBatteryTime: 300
+  batteryRestoreTime: 0
+  position: {x: 0, y: 0, z: 0.2}
+  rotation: {x: 355.65, y: 200, z: 0}
+  scale: {x: 0.05, y: 0.05, z: 0.05}

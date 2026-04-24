@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eca2808725f3449f59d94897eeb95c44, type: 3}
+  m_Name: Coffee
+  m_EditorClassIdentifier: Assembly-CSharp::Item
+  displayName: Coffe
+  description: Machiatto
+  icon: {fileID: 21300000, guid: bb5b72e5a9aa2483cbd381f1612449e0, type: 3}
+  prefab: {fileID: 5139598001880863842, guid: 7e0942765f0914aeca57b6461a7aaaa3, type: 3}
+  handPrefab: {fileID: 5139598001880863842, guid: 7e0942765f0914aeca57b6461a7aaaa3, type: 3}
+  isUniqueItem: 0
+  usageType: 5
+  initialBatteryTime: 300
+  batteryRestoreTime: 0
+  position: {x: 0.1, y: 0, z: 0.2}
+  rotation: {x: 270, y: 43.9, z: 0}
+  scale: {x: 0.05662, y: 0.056619998, z: 0.12150001}

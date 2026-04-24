@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eca2808725f3449f59d94897eeb95c44, type: 3}
+  m_Name: Dinner Note
+  m_EditorClassIdentifier: Assembly-CSharp::Item
+  displayName: Dinner Note
+  description: "We were supposed to meet here after closing. Just the four of us
+    \u2014 like we always did.  But the lights went out before they arrived. I set
+    the table anyway.  I can still hear them laughing sometimes. Their chairs scrape
+    the floor when I\u2019m not looking.  Maybe if I set it right this time, they\u2019ll
+    come back.  A drink for my ever alert Mother.  A meal for the ever hungry Father. 
+    A plate for my Sister, she doesn't have much of an appetite because of her job. 
+    A sweet treat to me, now all alone.  They said they wouldn\u2019t eat without
+    me\u2026  \u201CEveryone must sit. Everyone must eat. Everyone must be... together\u201D"
+  icon: {fileID: 21300000, guid: b821b560b6a98411a8f2fd43f87d2149, type: 3}
+  prefab: {fileID: 1169468687731530601, guid: 28f34c88f411645f0b9f97dba7d5775c, type: 3}
+  handPrefab: {fileID: 1169468687731530601, guid: 28f34c88f411645f0b9f97dba7d5775c, type: 3}
+  isUniqueItem: 0
+  usageType: 0
+  initialBatteryTime: 300
+  batteryRestoreTime: 0

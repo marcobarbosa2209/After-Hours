@@ -1,0 +1,87 @@
+:root {
+    transition-property: opacity;
+    transition-duration: 0.5s;
+}
+
+.header {
+}
+
+.button {
+    font-size: 80px;
+    -unity-font-definition: url("project://database/Assets/UI%20Toolkit/Fonts/AlegreyaSans-Black.ttf?fileID=12800000&guid=31f0fea4bf99046cfa3a6d654f1829ad&type=3#AlegreyaSans-Black");
+    color: rgba(255, 255, 255, 0.65);
+    -unity-background-image-tint-color: rgba(0, 0, 0, 0.09);
+    width: 250px;
+    height: 100px;
+    left: 55px;
+    transition-timing-function: ease-in-out;
+}
+
+.dark-button {
+    color: rgba(0, 0, 0, 0.65);
+}
+
+.character-button {
+    -unity-background-image-tint-color: rgb(255, 255, 255);
+}
+
+.button:hover {
+    background-image: none;
+    scale: 1.1 1.1;
+    -unity-background-image-tint-color: rgb(255, 75, 100);
+    color: rgb(219, 107, 106);
+    transition-timing-function: ease-in-out;
+    transition-duration: 0.3s;
+    rotate: 2deg;
+}
+
+.TextField > TextInput {
+    background-color: rgba(0, 0, 0, 0.63);
+    -unity-font-definition: url("project://database/Assets/UI%20Toolkit/Fonts/AlegreyaSans-Black.ttf?fileID=12800000&guid=31f0fea4bf99046cfa3a6d654f1829ad&type=3#AlegreyaSans-Black");
+    color: rgba(255, 255, 255, 0.78);
+}
+
+.TextField-Success > TextInput {
+    background-color: rgba(0, 0, 0, 0.63);
+    -unity-font-definition: url("project://database/Assets/UI%20Toolkit/Fonts/AlegreyaSans-Black.ttf?fileID=12800000&guid=31f0fea4bf99046cfa3a6d654f1829ad&type=3#AlegreyaSans-Black");
+    color: green;
+}
+
+.TextField-Failure > TextInput {
+    background-color: rgba(0, 0, 0, 0.63);
+    -unity-font-definition: url("project://database/Assets/UI%20Toolkit/Fonts/AlegreyaSans-Black.ttf?fileID=12800000&guid=31f0fea4bf99046cfa3a6d654f1829ad&type=3#AlegreyaSans-Black");
+    color: red;
+}
+
+.root-container {
+    opacity: 1;
+    transition-property: opacity;
+    transition-duration: 0.5s;
+    transition-timing-function: ease-in-out;
+}
+
+.faded-out {
+    opacity: 0;
+}
+
+.settings-control {
+    width: 1000px;
+    font-size: 70px;
+    -unity-font-definition: url("project://database/Assets/UI%20Toolkit/Fonts/AlegreyaSans-Black.ttf?fileID=12800000&guid=31f0fea4bf99046cfa3a6d654f1829ad&type=3#AlegreyaSans-Black");
+    color: rgba(255, 255, 255, 0.71);
+    margin-bottom: 20px;
+}
+
+.settings-control > .unity-label {
+    width: 500px;
+    -unity-text-align: middle-left;
+}
+
+.settings-control > .unity-base-field__input {
+    width: 600px;
+    -unity-text-align: middle-right;
+}
+
+.settings-control:focus > .unity-label {
+    color: rgba(255, 255, 255, 0.71);
+}

@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eca2808725f3449f59d94897eeb95c44, type: 3}
+  m_Name: Book
+  m_EditorClassIdentifier: Assembly-CSharp::Item
+  displayName: Old Book
+  description: 'Cryptography For Beginners: g3 h4 i5'
+  icon: {fileID: 21300000, guid: 9f8fbf5a7676a406f9048413b48e6c61, type: 3}
+  prefab: {fileID: 2190662918323700674, guid: a77a3720156124c049d0170106770202, type: 3}
+  handPrefab: {fileID: 2190662918323700674, guid: a77a3720156124c049d0170106770202, type: 3}
+  isUniqueItem: 0
+  usageType: 0
+  initialBatteryTime: 300
+  batteryRestoreTime: 0
+  position: {x: 0, y: 0, z: 0.05}
+  rotation: {x: 90, y: 60, z: 180}
+  scale: {x: 0.1, y: 0.1, z: 0.1}

@@ -1,0 +1,114 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9f3758f8f58fdef43803eb9be1df0608, type: 3}
+  m_Name: PhotonServerSettings
+  m_EditorClassIdentifier: 
+  AppSettings:
+    AppIdRealtime: 42ba57f9-03dd-4943-8a4f-b325135f4c2c
+    AppIdFusion: 
+    AppIdChat: 42ba57f9-03dd-4943-8a4f-b325135f4c2c
+    AppIdVoice: 5d7d9a7e-af34-49be-a5ac-83d91dbdcb04
+    AppVersion: 
+    UseNameServer: 1
+    FixedRegion: 
+    Server: 
+    Port: 0
+    ProxyServer: 
+    Protocol: 0
+    EnableProtocolFallback: 1
+    AuthMode: 0
+    EnableLobbyStatistics: 0
+    NetworkLogging: 1
+  DevRegion: eu
+  PunLogging: 0
+  EnableSupportLogger: 0
+  RunInBackground: 1
+  StartInOfflineMode: 0
+  RpcList:
+  - CantHearYou
+  - ChangeColour
+  - ClickRpc
+  - DestroyRpc
+  - HeresWhy
+  - ActivateRegister
+  - DestroyItem
+  - DestroySpaceship
+  - Fire
+  - FlipInteract
+  - ItemPickedUp
+  - RespawnSpaceship
+  - RPC_CloseDoor
+  - RPC_CreateVisual
+  - RPC_OpenDoor
+  - RPC_OpenRegister
+  - RPC_PlayerEntered
+  - RPC_PlayerExited
+  - RPC_SetLocked
+  - RPC_SetRemoteHeldModel
+  - SelectCharacter
+  - SetPlayerReadyStatus
+  - StartGame
+  - SpawnPlayerRPC
+  - StartGameRPCAndSpawn
+  - SetWalkieTalkieEnabled
+  - SetWalkieTalkiePressed
+  - KillPlayer
+  - RespawnPlayerRPC
+  - RPC_KillPlayer
+  - RPC_AddBatteryToWalkieTalkie
+  - RPC_CollectUniqueItem
+  - SetActiveState
+  - SpawnKeyAtDispenser
+  - ActivateKeypad
+  - Animate
+  - CompleteMinigameRPC
+  - OpenTunnelRPC
+  - SetInteract
+  - OpenSafeRPC
+  - DeactivateKeypad
+  - RPC_PlaceItem
+  - RPC_RemoveItem
+  - RPC_ClearTrayState
+  - FindSpawnPlayerForLocalPlayer
+  - Deactivate
+  - RPC_SemiOpenDoor
+  - ClearItemsAfterCompletion
+  - StartMinigameRPC
+  - OpenSafe
+  - OpenTunnel
+  - SpawnItem
+  - RestartLevel
+  - UpdatePlayersInZoneRPC
+  - SetPlayerDropped
+  - DestroySelf
+  - RPC_ResetUniqueItems
+  - RPC_ResetUniqueItem
+  - ToggleComputerComponents
+  - TogglePlay
+  - ToggleComponents
+  - RPC_CancelVoteGiveUp
+  - RPC_VoteGiveUp
+  - ShowGiveUpUI
+  - ResetButton
+  - SetButtonSuccess
+  - RemoveSpawnPointRPC
+  - RPC_SetPlayerNearDoor
+  - RPC_SetProne
+  - RPC_TriggerJump
+  - RPC_TriggerLand
+  - RPC_SetJump
+  - RPC_SetPlayerInZone
+  - RPC_ReceiveMedication
+  - Finish
+  DisableAutoOpenWizard: 1
+  ShowSettings: 1
+  DevRegionSetOnce: 1

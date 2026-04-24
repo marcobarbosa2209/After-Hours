@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eca2808725f3449f59d94897eeb95c44, type: 3}
+  m_Name: Screwdriver
+  m_EditorClassIdentifier: Assembly-CSharp::Item
+  displayName: Screwdriver
+  description: Used to screw things (ya mom lul)
+  icon: {fileID: 21300000, guid: 7e40b4c5fd678428ea346fdd24a751b1, type: 3}
+  prefab: {fileID: 6780815518493276727, guid: 94b24fa04ec3842d8ac1d3adf9c374ac, type: 3}
+  handPrefab: {fileID: 6780815518493276727, guid: 94b24fa04ec3842d8ac1d3adf9c374ac, type: 3}
+  isUniqueItem: 1
+  usageType: 3
+  initialBatteryTime: 300
+  batteryRestoreTime: 0

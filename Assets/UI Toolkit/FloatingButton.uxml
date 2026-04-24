@@ -1,0 +1,5 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:VisualElement name="FB-Container" style="flex-grow: 1; border-top-left-radius: 16px; border-top-right-radius: 16px; border-bottom-right-radius: 16px; border-bottom-left-radius: 16px; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; background-color: rgba(0, 0, 0, 0.5); justify-content: center;">
+        <ui:Label text="E" name="UNI-WalkieTalkieTimerText" style="align-self: center; align-content: auto; font-size: 400px; -unity-font-definition: url(&quot;project://database/Assets/UI%20Toolkit/Fonts/AlegreyaSans-Black.ttf?fileID=12800000&amp;guid=31f0fea4bf99046cfa3a6d654f1829ad&amp;type=3#AlegreyaSans-Black&quot;); justify-content: center; color: rgba(255, 255, 255, 0.71); width: auto; -unity-text-align: upper-center;" />
+    </ui:VisualElement>
+</ui:UXML>

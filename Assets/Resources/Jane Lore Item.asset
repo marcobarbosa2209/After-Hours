@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eca2808725f3449f59d94897eeb95c44, type: 3}
+  m_Name: Jane Lore Item
+  m_EditorClassIdentifier: Assembly-CSharp::Item
+  displayName: Restricted Folder
+  description: "Background:\\n   Jane is a 29-year-old trauma surgeon with years
+    of experience working in emergency response.     Calm, efficient, and emotionally
+    detached, she has faced life-or-death situations countless times.     Her colleagues
+    often describe her as \u201Ctoo composed\u201D, a professional who never falters,
+    no matter how chaotic the scene.\\n\\nReason for selection:\\n   Her ability
+    to remain emotionally stable in high-stress environments makes her an ideal test
+    subject.     The company is interested in observing how someone trained to suppress
+    empathy and fear reacts when stripped of control and exposed to prolonged psychological
+    stress. "
+  icon: {fileID: 21300000, guid: 7abb67ec7868946f7995f8551db964f8, type: 3}
+  prefab: {fileID: 6943276780647326275, guid: 05d5bfa6b53f54e18a8823cebe2e77d2, type: 3}
+  handPrefab: {fileID: 6943276780647326275, guid: 05d5bfa6b53f54e18a8823cebe2e77d2, type: 3}
+  isUniqueItem: 0
+  usageType: 0
+  initialBatteryTime: 300
+  batteryRestoreTime: 0
+  position: {x: 0, y: 0, z: 0.1}
+  rotation: {x: 327.19998, y: 200.00002, z: -0.0000045707043}
+  scale: {x: 0.1, y: 0.1, z: 0.1}

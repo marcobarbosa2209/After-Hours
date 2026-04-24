@@ -1,0 +1,11 @@
+.text-keypad-input > .unity-text-field__input {
+    color: white;
+}
+
+.text-keypad-success > .unity-text-field__input {
+    color: rgb(0, 255, 0);
+}
+
+.text-keypad-failure > .unity-text-field__input {
+    color: rgb(255, 0, 0);
+}

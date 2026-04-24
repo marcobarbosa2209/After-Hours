@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ba130a25a76ba4e7194b0799a4c2001a, type: 3}
+  m_Name: Jane
+  m_EditorClassIdentifier: Assembly-CSharp::Character
+  id: 
+  characterName: Jane Harper
+  description: "Jane is a 29-year-old trauma surgeon with years of experience working
+    in emergency response. Calm, efficient, and emotionally detached, she has faced
+    life-or-death situations countless times. Her colleagues often describe her as
+    \u201Ctoo composed\u201D, a professional who never falters, no matter how chaotic
+    the scene."
+  perks: Her ability to remain emotionally stable in high-stress environments makes
+    her an ideal test subject. The company is interested in observing how someone
+    trained to suppress empathy and fear reacts when stripped of control and exposed
+    to prolonged psychological stress.
+  icon: {fileID: 21300000, guid: 766546344454247fe83ac10a246b2cb7, type: 3}
+  characterController: {fileID: 0}
+  prefab: {fileID: 6719844862264814047, guid: 3eb490d078b675140bdadf85b7f9e7c2, type: 3}

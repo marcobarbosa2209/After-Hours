@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eca2808725f3449f59d94897eeb95c44, type: 3}
+  m_Name: Haloperidol
+  m_EditorClassIdentifier: Assembly-CSharp::Item
+  displayName: Haloperidol
+  description: A strange medication. I wonder what it's use is.
+  icon: {fileID: 21300000, guid: a552fbfff63794b5fb0536d6a0752be8, type: 3}
+  prefab: {fileID: 7250131456215334159, guid: c5117caa836cd429d9c75c8873ce248f, type: 3}
+  handPrefab: {fileID: 7250131456215334159, guid: c5117caa836cd429d9c75c8873ce248f, type: 3}
+  isUniqueItem: 0
+  usageType: 0
+  initialBatteryTime: 300
+  batteryRestoreTime: 0
+  position: {x: 0, y: 0, z: 0.07}
+  rotation: {x: 285, y: 0, z: 313.27002}
+  scale: {x: 0.023885068, y: 0.09258704, z: 0.0705143}

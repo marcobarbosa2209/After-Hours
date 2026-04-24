@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ba130a25a76ba4e7194b0799a4c2001a, type: 3}
+  m_Name: Jole
+  m_EditorClassIdentifier: Assembly-CSharp::Character
+  id: 
+  characterName: Jole Bron
+  description: "Jole Bron, 17, is the youngest among the group, a quiet, introspective
+    teenager who worked part-time at the mall before the experiment began. A bright
+    but anxious kid, Jole often kept to himself, spending hours exploring maintenance
+    corridors and service tunnels instead of socializing. His curiosity about how
+    things worked: the wiring behind walls, the machinery beneath escalators; was
+    one of the few ways he felt in control of his world. Raised in a strict household
+    and burdened by constant self-doubt, Jole developed a deep fear of disappointing
+    others. Despite his intelligence, he\u2019s emotionally fragile and easily overwhelmed
+    by stress. The company saw in him not only an easy target but an opportunity:
+    to test how a developing mind would deteriorate under the insanity gas."
+  perks: Unlike the others, Jole was chosen for his vulnerability. His youth and
+    unstable emotional state make him the control variable in the experiment, allowing
+    the researchers to measure how quickly fear and confusion set in compared to
+    the stronger adults around him.
+  icon: {fileID: 21300000, guid: f8c0a7fc71f674ba5ab784f599e01c68, type: 3}
+  characterController: {fileID: 0}
+  prefab: {fileID: 6719844862264814047, guid: ae298369b39846f4baf81721c7e6857b, type: 3}

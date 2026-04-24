@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: b830b44ef727b4100b747e53bcc1049d
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - outlineMaterial: {fileID: 2100000, guid: 178429f4fae24488a88bd4cb262230a8, type: 2}
+  - floatingIconPoint: {instanceID: 0}
+  - floatingIconPrefab: {fileID: 3332921653707347799, guid: fc8f1b34eb72c40d0b9609ebc0612c04, type: 3}
+  - floatingIconInstance: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

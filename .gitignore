@@ -1,0 +1,65 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]serSettings/
+
+# Unity cache and crash data
+sysinfo.txt
+*.stacktrace
+
+# Memory captures and recordings
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# Ignore Addressables build data
+[Aa]ssets/AddressableAssetsData/*/*.bin*
+[Aa]ssets/StreamingAssets/aa.meta
+[Aa]ssets/StreamingAssets/aa/
+
+# Visual Studio / JetBrains Rider / IDE stuff
+.vs/
+*.sln
+*.csproj
+*.user
+*.userprefs
+*.unityproj
+*.pidb
+*.booproj
+*.svd
+*.suo
+*.tmp
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# JetBrains Rider
+[Aa]ssets/Plugins/Editor/JetBrains*
+
+# Gradle and Android
+.gradle/
+crashlytics-build.properties
+
+# Builds
+*.apk
+*.aab
+*.app
+*.unitypackage
+*.unitypackage.meta
+ExportedObj/
+
+# Consulo
+.consulo/
+
+# Optional - ignore Asset Store tools (if not using)
+# Assets/AssetStoreTools*
+
+# Unity meta files generated for ignored files
+*.pdb.meta
+*.pidb.meta
+*.mdb.meta
+

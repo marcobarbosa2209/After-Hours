@@ -1,0 +1,11 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/TitleScreenStyle.uss?fileID=7433441132597879392&amp;guid=a7daa53858f8a42d79548e632e45c269&amp;type=3#TitleScreenStyle" />
+    <ui:VisualElement style="flex-grow: 1;">
+        <ui:Button text="&#10;" name="RLI-JoinButton" style="-unity-font-definition: url(&quot;project://database/Assets/UI%20Toolkit/Fonts/AlegreyaSans-Black.ttf?fileID=12800000&amp;guid=31f0fea4bf99046cfa3a6d654f1829ad&amp;type=3#AlegreyaSans-Black&quot;); font-size: 24px; -unity-font-style: normal; -unity-text-align: middle-left; background-color: rgba(0, 0, 0, 0.53); color: rgb(255, 255, 255); align-self: auto; align-content: flex-start; align-items: center; flex-wrap: nowrap; flex-direction: row; height: 100px; border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0;">
+            <ui:Label text="Room Name" name="RLI-RoomName" style="flex-grow: 1; font-size: 40px;" />
+            <ui:Label text="&#10;" name="RLI-RoomLocked" style="background-image: url(&quot;project://database/Assets/Scripts/UI/locked.png?fileID=2800000&amp;guid=bcdb9e866daf245fabc55f712ffc01a6&amp;type=3#locked&quot;); justify-content: center; align-items: center; width: 40px; height: 41px;" />
+            <ui:Label text="&#10;" name="RLI-RoomUnlocked" style="background-image: url(&quot;project://database/Assets/Scripts/UI/unlocked.png?fileID=2800000&amp;guid=d4651e8f31aa345029fe6fee3ebb58da&amp;type=3#unlocked&quot;); justify-content: center; align-items: center; width: 40px; height: 40px; -unity-background-image-tint-color: rgb(255, 255, 255); border-left-color: rgb(255, 255, 255); border-right-color: rgb(255, 255, 255); border-top-color: rgb(255, 255, 255); border-bottom-color: rgb(255, 255, 255);" />
+            <ui:Label text="0/4" name="RLI-PlayerCount" style="font-size: 40px; width: 60px; align-self: center; align-items: flex-end; -unity-text-align: middle-right;" />
+        </ui:Button>
+    </ui:VisualElement>
+</ui:UXML>
